@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "C:\\Users\\Patrick\\.config\\herd\\bin\\php85\\php.exe",
+            "args": [
+                "C:\\sites_laravel\\laravel13-vinyl-shop-start\\artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
